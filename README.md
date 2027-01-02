@@ -4,6 +4,8 @@
 
 > 更多完整图文案例与 7×24 远程运维托管服务请访问：[晋元网络官网](https://www.jyops.cn/) · [IT 运维外包服务](https://www.jyops.cn/ops.html) · [全部案例与资讯](https://www.jyops.cn/news/)
 
+**AibotOps 版本选型** · [社区版已开源](https://github.com/whatmryang/AibotOps-Community)，包含安全中心和单站点 WAF。专业版和企业版均支持跨网络运维，企业版另含多租户隔离、资产自动发现和品牌定制。[53 项功能对比](https://github.com/whatmryang/whatmryang/blob/main/AibotOps-editions.md)
+
 ## 全部实战案例目录（共 95 篇）
 
 | 序号 | 日期 | 案例标题（站内文档） | 官网图文原文 |
